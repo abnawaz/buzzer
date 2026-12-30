@@ -1,0 +1,23 @@
+{
+  "name": "Buzzer",
+  "short_name": "Buzzer",
+  "description": "Live NBA, tennis and soccer scores, game simulations and picks that grade themselves.",
+  "id": "./",
+  "start_url": "./#live",
+  "scope": "./",
+  "lang": "en",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7",
+  "categories": ["sports"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Make a parlay", "url": "./#maker", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Tracker", "url": "./#picks", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}

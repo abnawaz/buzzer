@@ -1,6 +1,6 @@
 /* Buzzer's offline helper. Opens the app from this device at once. Scores always come from the network.
    Change VERSION on every release. If someone forgets, each launch still checks the page itself for changes. */
-const VERSION = 'buzzer-679df270e3';
+const VERSION = 'buzzer-a8fedf5376';
 const PAGE = './';
 const SHELL = [PAGE, 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-512-maskable.png', 'apple-touch-icon.png'];
 
